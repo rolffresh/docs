@@ -1,9 +1,9 @@
 ---
 title: "Projects on the Calendar"
-description: "See when your Linear projects start and when they're due, right on the calendar."
+description: "See when your Linear projects start and when they're due, and change those dates right on the calendar."
 ---
 
-LinCal shows your Linear projects on the calendar as **pills** on the day a project starts and on the day it's due. This lets you plan tasks around project dates without leaving the calendar.
+LinCal shows your Linear projects on the calendar as **pills** on the day a project starts and on the day it's due. This lets you plan tasks around project dates, and move those dates, without leaving the calendar.
 
 ![LinCal project pills on the calendar](/images/using-lincal/LinCal-ProjectPills.png)
 
@@ -22,7 +22,7 @@ If several projects land on the same day, the pills get smaller to fit. The firs
 
 ## Hover for details
 
-Hover a pill to see:
+Hover a pill to open the project card. It shows:
 
 - The project name
 - Progress as a percentage
@@ -31,10 +31,41 @@ Hover a pill to see:
 - The project status
 - The project lead, if there is one
 
-![LinCal project pill hover details](/images/using-lincal/LinCal-ProjectPillHover.png)
+![LinCal project card open with the project's days highlighted on the calendar](/images/using-lincal/LinCal-ProjectSpan.webp)
 
 
-If a project's dates are set by quarter, half year or year in Linear, the hover shows them the same way, for example "Q3 2026".
+If a project's dates are set by quarter, half year or year in Linear, the card shows them the same way, for example "Q3 2026".
+
+While the card is open, the days from the project's start date to its target date are lightly highlighted on the calendar, so you can see the project's full span at a glance.
+
+## Change start and target dates
+
+You can change a project's dates straight from the project card:
+
+1. Hover the project's start or target pill to open its card.
+2. Click the start date or the target date.
+3. Pick a day in the small calendar.
+
+![LinCal project card with the start and target dates](/images/using-lincal/LinCal-ProjectCardDates.webp)
+
+![LinCal project card with the target date picker open](/images/using-lincal/LinCal-ProjectDatePicker.webp)
+
+The change is saved to Linear right away.
+
+LinCal follows the same rules as Linear:
+
+- A start date can't be after the target date.
+- A target date can't be before the start date.
+
+To remove a date, choose **Clear start date** or **Clear target date** in the picker.
+
+<Note>
+The date picker sets exact days only. If a project uses a broader timeframe in Linear, such as "Q3 2026" or "H2 2026", it stays that way until you pick a day. The picker tells you that picking a day turns it into an exact date.
+</Note>
+
+### Following your changes
+
+The card stays open while you edit and moves along with the pill when a date changes. If the new date is outside the part of the calendar you're looking at, a message appears with a **Show** button. Click it to scroll to the new date and open the card there.
 
 ## Open a project in Linear
 
